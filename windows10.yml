@@ -3,11 +3,12 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "10"
+      VERSION: "tiny10"
       USERNAME: "jinn"
       PASSWORD: "zaad"
       RAM_SIZE: "8G"
       CPU_CORES: "2"
+      AUDIO: "Y"
     cap_add:
       - NET_ADMIN
     ports:
